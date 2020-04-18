@@ -12,7 +12,7 @@ When we are actively working on multiple features for a project, there will be t
 4. If you have already created a pull request, then close it.
    If you have already pushed your branch to the remote (usually GitHub), then remove it.
    1. Alternatively, create a new branch:  `git checkout -b feature/123-short-description-updated`
-   2. See [Do not rebase commits that you pushed to a remote repository](/Colibri-code/guide/wiki/Git-Branching,-Merging-and-Rebasing#do-not-rebase-commits-that-you-pushed-to-a-remote-repository).
+   2. See [Do not rebase commits that you pushed to a remote repository](https://github.com/Colibri-code/monkeycloud/wiki/Git-Branching,-Merging-and-Rebasing#do-not-rebase-commits-that-you-pushed-to-a-remote-repository).
 5. Push your rewritten or new branch to the remote:
    `git push -u origin`
 6. If you are ready, then create a new pull request.
