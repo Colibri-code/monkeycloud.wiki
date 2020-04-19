@@ -12,7 +12,7 @@ Search the issue queue for any relevant existing issues that already document th
 ### Testing instructions
 
 - All issues should include steps for how the completed work will be tested. This should be updated with more detail as the issue gets more specifics about how it will be implemented. 
-- After development is complete and [a PR is created](https://github.com/Colibri-code/guide/wiki/Pull-Requests#creating-a-pull-request) the developer should go back and follow the testing instructions on their work that was deployed to Probo.CI and update testing steps as needed before assigning to the PM for QA.
+- After development is complete and [a PR is created](https://github.com/Colibri-code/monkeyscloud/wiki/Pull-Requests#creating-a-pull-request) the developer should go back and follow the testing instructions on their work that was deployed to Probo.CI and update testing steps as needed before assigning to the PM for QA.
 - It is recommended that testing steps be written in a Behat style syntax so that automated tests can more easily be written.
 
 ### Bug reports
