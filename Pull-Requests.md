@@ -12,7 +12,7 @@ When a feature branch is ready for QA and code review:
 4. Click _Create pull request_
 5. Enter the corresponding issue number, e.g. "#123" in the pull request _Leave a comment_ text area. This creates a back-reference link and status icon from the issue to the pull request. You may leave the title unchanged or alter as you see fit. Additional comments can be added to the description, but the issue is typically a better place for this information.
 6. Click _Create pull request_ to submit
-7. Wait for Probo to create an environment and [test your work](https://github.com/Colibri-code/monkeyscloud/wiki/Creating-Issues#testing-instructions) to make sure that it deployed properly.
+7. Wait for Probo to create an environment and [test your work](https://github.com/Colibri-code/monkeycloud/wiki/Creating-Issues#testing-instructions) to make sure that it deployed properly.
 8. Copy the Probo environment URL (including path, if relevant) and paste it as a comment in the issue, e.g.  
   `QA: https://6f35594d-3b24-4796-b16c-eab762f349b4--pr-388.probo.build/theme/pattern-lab/public/?p=organisms-header`
 9. Change the corresponding issue state label to _Feature QA_ and reassign it to the project manager or appropriate user.
