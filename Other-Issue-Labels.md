@@ -1,0 +1,9 @@
+- **blocked** - Blocked by another issue.
+- **content** - Content changes that should take place on the site with the canonical or otherwise designated content database.
+- **discovery** - 
+- **duplicate** - To mark issues closed as duplicates. It should also link to the issue this is a duplicate of.
+- **maintenance program** - For tracking any issues related to scheduled monthly maintenance updates.
+- **manual deployment** - Indicates that an issue has a manual step for staging and production deployments.
+- **needs estimate** - Work that needs an estimate/approval before starting
+- **priority** - Indicates issues that should be worked on first.
+- **question** - There is an outstanding question that is blocking further work.
