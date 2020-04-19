@@ -17,4 +17,4 @@ When all of the steps detailed in a deployment issue or complete, it should be i
 
 Hotfixes are often labeled with a sprint milestone to increase their visibility, but they are deployed independently of the milestone release. Hotfixes do not use sprint deployment issues. Instead, add the subtasks for the deployment as a comment to the hotfix issue.
 
-[Read more about Hotfixes](https://github.com/Colibri-code/monkeyscloud/wiki/Hotfixes)
+[Read more about Hotfixes](https://github.com/Colibri-code/monkeycloud/wiki/Hotfixes)
