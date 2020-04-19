@@ -3,7 +3,7 @@ Colibri code developer on-boarding guide for Monkeys.cloud OpenSource Project
 
 Please review this guide with your supervisor. It is a GitHub wiki, which also can be cloned and used locally.
 
-`git clone https://github.com/Colibri-code/monkeyscloud.wiki.git`
+`git clone https://github.com/Colibri-code/monkeycloud.wiki.git`
 
  Contributions are always welcome.
 
