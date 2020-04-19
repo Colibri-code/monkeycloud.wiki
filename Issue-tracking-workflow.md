@@ -1,4 +1,4 @@
-![![GitHub Workflow diagram](http://www.colibricode.com/wp-content/uploads/2020/04/git-devops-workflow.png)]
+![![GitHub Workflow diagram](http://www.colibricode.com/wp-content/uploads/2020/04/git-devops-workflow.png)
 
 ## State labels
 
@@ -7,7 +7,7 @@ State labels are typically used sequentially in a sprint to indicate the environ
 - **0 - Backlog** – All issues not ready for work
 - **1 - Slated** – Any issue that is ready for work. If you are looking for more work, check for unassigned issues here. Assign it to yourself and maybe check in with whoever created it to make sure it makes sense for you to work on it.
 - **2 - Code** - Work has been started and is in progress. Assigned to the developer working on the task or whoever has the next action.
-- Create pull request (see [Pull Requests](/Colibri-code/monkeyscloud/wiki/Pull-Requests))
+- Create pull request (see [Pull Requests](/Colibri-code/monkeycloud/wiki/Pull-Requests))
   - **3A - Feature QA** - Work is ready for review. Document steps necessary to test in the issue in a comment and assign it to the PM or whoever can best QA the expected outcome.
   - **3B - Code review** - Work is complete and ready for a developer to review. Typically, the issue is then assigned to the lead developer. Occasionally, it is helpful for another developer or stakeholder to review the changes. It is not necessary to assign or label the associated pull request.
 - **4 - Dev queue** - Work is merged to development branch on GitHub but not yet deployed to the hosting repository.
@@ -25,13 +25,13 @@ Do not close issues with state labels. The project manager will close them once 
 
 Formal deployments are made to the staging and production environments. Deployment issues are used to facilitate and log this process.
 
-[Read more about Deployments](/Colibri-codes/monkeyscloud/wiki/Deployments)
+[Read more about Deployments](/Colibri-codes/monkeycloud/wiki/Deployments)
 
 ## Hotfixes
 
 Hotfixes are treated as a special case of workflow and priority. Think of hotfixes as a way for work to get the VIP treatment and cut to the front of a line to get onto production. Any kind of work that can be managed in a single issue can be treated as a hotfix, but typically it is a security update or critical bug fix.
 
-[Read more about Hotfixes](/Colibri-codes/monkeyscloud/wiki/Hotfixes)
+[Read more about Hotfixes](/Colibri-codes/monkeycloud/wiki/Hotfixes)
 
 ## Content
 
